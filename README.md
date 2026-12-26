@@ -1,6 +1,3 @@
-# pc-cheat-checking-rulebook
-PC cheat checking rulebook and anti-cheat inspection guide for esports tournaments.anti-cheat, pc-check, cheat-detection, esports, tournament-rules, digital-forensics, rulebook, competitive-gaming
-
 # PC Cheat Checking Rulebook for Esports Tournaments
 
 Official Competitive Integrity and PC Inspection Standard · Author: Tasfik Abdullah
@@ -8,6 +5,8 @@ Official Competitive Integrity and PC Inspection Standard · Author: Tasfik Abdu
 A **PC check guide and anti-cheat inspection rulebook** for esports and competitive gaming tournaments. It covers how to check a PC for cheats, live inspection, Windows forensic artifacts (Prefetch, Amcache, Shimcache, BAM, UserAssist), cheat logs, DMA hardware cheats, evidence handling, penalties and appeals.
 
 **Useful for:** tournament organizers, PC checkers, anti-cheat staff, team managers and players.
+
+📋 **[PC Checker Indicator List (177 items)](CHECKER_INDICATORS.md)**
 
 ## Article 1. Purpose, Scope and Authority
 
