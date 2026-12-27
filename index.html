@@ -1,40 +1,314 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PC Checking Rule Book & Anti-Cheat Inspection Guide</title>
-  <meta name="description" content="Open-source PC checking rule book, screenshare checklist, and digital forensics inspection guide for competitive gaming and esports." />
-  <meta name="keywords" content="pc checking rule book, pc check checklist, anti-cheat guide, screenshare guide, esports integrity, digital forensics" />
-  <!-- Google Search Console Verification Tag নিচে বসান -->
-  <!-- <meta name="google-site-verification" content="googled5be0d225843ab0e.html" /> -->
-  <link rel="stylesheet" href="https://jsdelivr.net" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PC Checking Rule Book | Anti-Cheat Inspection Guide</title>
+
+  <meta name="description" content="An open-source PC Checking Rule Book, anti-cheat inspection checklist, screenshare procedures and digital forensic investigation guide for competitive gaming and esports.">
+
+  <meta name="keywords" content="PC Checking, PC Cheat Checking, Rule Book, Anti-Cheat, Digital Forensics, Esports Integrity, Free Fire PC Checking">
+
+  <meta name="author" content="Bangladesh PC Community">
+  <meta name="robots" content="index, follow">
+
+  <!-- Replace with your actual website URL -->
+  <link rel="canonical" href="https://tasfik222.github.io/pc-cheat-checking-rulebook/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PC Checking Rule Book">
+  <meta property="og:description" content="Open-source PC checking standards and digital forensic inspection guide.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tasfik222.github.io/pc-cheat-checking-rulebook/">
+
+  <!-- Google Search Console -->
+  <!-- HTML file verification is handled by uploading Google's original verification file to the repository root. -->
+
+  <!-- GitHub Markdown CSS -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.min.css">
+
   <style>
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f6f8fa; color: #1f2328; }
-    header { background: #0d1117; color: #fff; padding: 16px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
-    header a { color: #58a6ff; text-decoration: none; font-weight: 600; margin-left: 16px; cursor: pointer; }
-    main { max-width: 920px; margin: 24px auto; background: #fff; padding: 32px; border: 1px solid #d0d7de; border-radius: 8px; }
-    @media (max-width: 600px) { main { margin: 12px; padding: 18px; } }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 17px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    nav a {
+      color: #c9d1d9;
+      text-decoration: none;
+      padding: 9px 13px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: #21262d;
+      color: #58a6ff;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+
+    main {
+      background: #ffffff;
+      color: #1f2328;
+      padding: 35px;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      min-height: 500px;
+      overflow-wrap: anywhere;
+    }
+
+    .markdown-body {
+      font-size: 15px;
+      line-height: 1.7;
+      background: #ffffff;
+    }
+
+    .status {
+      text-align: center;
+      padding: 70px 15px;
+      color: #8c959f;
+    }
+
+    .error {
+      color: #cf222e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: #8b949e;
+      font-size: 13px;
+      border-top: 1px solid #30363d;
+      margin-top: 45px;
+    }
+
+    footer a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+
+    @media(max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+        padding: 15px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      nav a {
+        font-size: 13px;
+        padding: 8px;
+        margin: 0;
+      }
+
+      .container {
+        margin: 15px auto;
+        padding: 0 10px;
+      }
+
+      main {
+        padding: 18px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <header>
-    <strong>PC Checking Rule Book</strong>
-    <nav>
-      <a onclick="loadDoc('README.md')">Rule Book</a>
-      <a onclick="loadDoc('CHECKER_INDICATORS.md')">Indicator List</a>
-      <a href="https://github.com" target="_blank">GitHub Repo ↗</a>
-    </nav>
-  </header>
-  <main id="content" class="markdown-body">Loading guide...</main>
-  <script src="https://jsdelivr.net"></script>
-  <script>
-    async function loadDoc(file) {
-      const res = await fetch(file);
-      const text = await res.text();
-      document.getElementById('content').innerHTML = marked.parse(text);
+
+<header>
+
+  <div class="logo">
+    PC Checking Rule Book
+  </div>
+
+  <nav>
+    <a href="#"
+       id="ruleBtn"
+       class="active"
+       onclick="loadDoc('README.md', this); return false;">
+       Rule Book
+    </a>
+
+    <a href="#"
+       id="indicatorBtn"
+       onclick="loadDoc('CHECKER_INDICATORS.md', this); return false;">
+       Indicator List
+    </a>
+
+    <a href="https://github.com/tasfik222/pc-cheat-checking-rulebook"
+       target="_blank"
+       rel="noopener noreferrer">
+       GitHub Repo ↗
+    </a>
+  </nav>
+
+</header>
+
+<div class="container">
+
+  <main id="content" class="markdown-body">
+    <div class="status">
+      Loading PC Checking Rule Book...
+    </div>
+  </main>
+
+</div>
+
+<footer>
+  <p>
+    Open Source PC Checking Documentation
+  </p>
+
+  <p>
+    Maintained by
+    <a href="https://github.com/tasfik222"
+       target="_blank"
+       rel="noopener noreferrer">
+       Bangladesh PC Community
+    </a>
+  </p>
+
+  <p>
+    © 2026 Bangladesh PC Community
+  </p>
+</footer>
+
+<!-- Markdown Parser -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<!-- HTML Sanitizer -->
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+
+<script>
+
+  const content = document.getElementById('content');
+
+  marked.setOptions({
+    gfm: true,
+    breaks: false
+  });
+
+  async function loadDoc(file, button) {
+
+    content.innerHTML = `
+      <div class="status">
+        Loading ${file}...
+      </div>
+    `;
+
+    document.querySelectorAll('nav a').forEach(a => {
+      a.classList.remove('active');
+    });
+
+    if (button) {
+      button.classList.add('active');
     }
-    loadDoc('README.md');
-  </script>
+
+    try {
+
+      const response = await fetch(file, {
+        cache: 'no-cache'
+      });
+
+      if (!response.ok) {
+        throw new Error(
+          `HTTP ${response.status}: ${response.statusText}`
+        );
+      }
+
+      const markdown = await response.text();
+
+      const parsedHTML = marked.parse(markdown);
+
+      content.innerHTML = DOMPurify.sanitize(parsedHTML);
+
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+
+    } catch (error) {
+
+      console.error('Document loading error:', error);
+
+      content.innerHTML = `
+        <div class="status error">
+          <h2>Unable to Load Document</h2>
+
+          <p>
+            The requested Markdown file could not be loaded.
+          </p>
+
+          <p>
+            File: ${file}
+          </p>
+
+          <p>
+            Please check the repository file name and path.
+          </p>
+
+          <button onclick="loadDoc('README.md')">
+            Reload Rule Book
+          </button>
+        </div>
+      `;
+
+    }
+
+  }
+
+  // Load default document
+  loadDoc('README.md');
+
+</script>
+
 </body>
 </html>
